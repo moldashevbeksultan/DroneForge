@@ -1,0 +1,57 @@
+name: Build and publish DroneForge downloads
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platforms;android-37"
+
+      - name: Build and lint Android APK
+        run: .\gradlew.bat lintDebug assembleDebug
+
+      - name: Build Windows desktop installers
+        working-directory: web
+        run: |
+          npm ci
+          npm run dist
+
+      - name: Publish release assets
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: DroneForge 1.0.0
+          body: |
+            DroneForge 1.0.0 оқу нұсқасы.
+
+            - Android APK — сынаққа арналған debug-құрастыру.
+            - Windows Setup — орнатқыш.
+            - Windows Portable — орнатусыз іске қосылатын нұсқа.
+            - PWA және бастапқы код осы репозиторийде берілген.
+          files: |
+            app/build/outputs/apk/debug/app-debug.apk
+            web/dist/DroneForge-1.0.0-Setup-x64.exe
+            web/dist/DroneForge-1.0.0-Portable-x64.exe
+          draft: false
+          prerelease: false

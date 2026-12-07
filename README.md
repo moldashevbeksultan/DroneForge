@@ -5,7 +5,7 @@ DroneForge — оқу мақсатындағы дрон бөлшектерін �
 ## Жүктеу
 
 - **Барлық шығарылымдар және файлдар:** [GitHub Releases](https://github.com/moldashevbeksultan/DroneForge/releases)
-- **Android APK:** [app-debug.apk жүктеу](https://github.com/moldashevbeksultan/DroneForge/releases/latest/download/app-debug.apk). Бұл — сынаққа арналған debug-нұсқа; Google Play үшін қолтаңбасы бар release жинағы емес.
+- **Android APK:** [DroneForge-Android-debug.apk жүктеу](https://github.com/moldashevbeksultan/DroneForge/raw/refs/heads/main/downloads/DroneForge-Android-debug.apk). Бұл — сынаққа арналған debug-нұсқа; Google Play үшін қолтаңбасы бар release жинағы емес.
 - **Windows орнатқышы:** [Setup x64 жүктеу](https://github.com/moldashevbeksultan/DroneForge/releases/latest/download/DroneForge-1.0.0-Setup-x64.exe).
 - **Windows portable-нұсқасы:** [Portable x64 жүктеу](https://github.com/moldashevbeksultan/DroneForge/releases/latest/download/DroneForge-1.0.0-Portable-x64.exe).
 - **PWA:** [Веб-қолданбаны ашу](https://moldashevbeksultan.github.io/DroneForge/).
