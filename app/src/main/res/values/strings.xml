@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroneForge</string>
+    <string name="login_title">Pilot Sign In</string>
+    <string name="pilot_name_hint">Pilot name</string>
+    <string name="login_button">Start building</string>
+    <string name="lifecycle_events">Lifecycle events:</string>
+    <string name="lifecycle_event_create">Created</string>
+    <string name="lifecycle_event_start">Started</string>
+    <string name="lifecycle_event_resume">Resumed</string>
+    <string name="lifecycle_event_pause">Paused</string>
+    <string name="lifecycle_event_stop">Stopped</string>
+    <string name="lifecycle_event_destroy">Destroyed</string>
+    <string name="enter_pilot_name">Enter a pilot name</string>
+    <string name="catalog">Catalog</string>
+    <string name="builder">Builder</string>
+    <string name="simulator">Simulator</string>
+    <string name="my_builds">My Builds</string>
+    <string name="profile">Profile</string>
+    <string name="category_all">All categories</string>
+    <string name="category_frame">Frame</string>
+    <string name="category_motor">Motor</string>
+    <string name="category_prop">Propeller</string>
+    <string name="category_battery">Battery</string>
+    <string name="category_fc">Flight controller</string>
+    <string name="category_camera">Camera</string>
+    <string name="sort_menu">Sort</string>
+    <string name="sort_by_price">By price</string>
+    <string name="sort_by_weight">By weight</string>
+    <string name="settings_menu">Settings</string>
+    <string name="part_details">Details</string>
+    <string name="copy_part_name">Copy name</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="delete_part">Delete</string>
+    <string name="back_button">Back</string>
+    <string name="part_name_copied">Name copied</string>
+    <string name="part_added_favorite">Added to favorites</string>
+    <string name="part_deleted">Part deleted</string>
+    <string name="part_not_deleted">Could not delete the part</string>
+    <string name="settings_coming_soon">Settings will be available later</string>
+    <string name="invalid_part_data">Could not open part: data is missing</string>
+    <string name="clipboard_unavailable">Clipboard is unavailable</string>
+    <string name="part_id_format">ID: %1$d</string>
+    <string name="image_placeholder_format">Placeholder image key: %1$s</string>
+    <string name="builder_intro">Choose components. The weight of one motor is counted four times.</string>
+    <string name="select_frame">Frame</string>
+    <string name="select_motor">Motor (per arm)</string>
+    <string name="select_prop">Propeller set</string>
+    <string name="select_battery">Battery</string>
+    <string name="select_fc">Flight controller</string>
+    <string name="select_camera">Camera (optional)</string>
+    <string name="frame_type">Frame type</string>
+    <string name="frame_type_x">X</string>
+    <string name="frame_type_h">H</string>
+    <string name="frame_type_cinewhoop">Cinewhoop</string>
+    <string name="module_gps">GPS module</string>
+    <string name="module_fpv">FPV module</string>
+    <string name="module_lights">Lights</string>
+    <string name="night_mode_on">Night lighting enabled</string>
+    <string name="night_mode_off">Night lighting disabled</string>
+    <string name="motor_power_format">Motor power: %1$d%%</string>
+    <string name="schedule_flight">Schedule flight</string>
+    <string name="flight_not_scheduled">No flight scheduled</string>
+    <string name="scheduled_flight_format">Flight scheduled: %1$s</string>
+    <string name="build_summary_title">Build estimate</string>
+    <string name="build_summary_format">Weight: %1$.1f g\nThrust: %2$.0f g\nFlight time: %3$.1f min\nPrice: %4$.2f units\n\nCompatibility:\n%5$s</string>
+    <string name="build_button">Build</string>
+    <string name="reset_builder">Reset selection</string>
+    <string name="reset_builder_title">Reset selected parts?</string>
+    <string name="reset_builder_message">All selected components and settings will be restored to their defaults.</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="confirm_button">Confirm</string>
+    <string name="builder_choose_required">Choose a frame, motor, propeller, battery, and controller.</string>
+    <string name="build_name_title">Build name</string>
+    <string name="build_name_hint">For example, SkyRacer</string>
+    <string name="build_name_empty">Enter a build name</string>
+    <string name="assembly_progress">Building…</string>
+    <string name="build_saved">Build saved</string>
+    <string name="build_save_error">Could not save the build</string>
+    <string name="my_builds_empty">No saved builds yet</string>
+    <string name="build_rename">Rename</string>
+    <string name="build_delete">Delete build</string>
+    <string name="delete_build_title">Delete build?</string>
+    <string name="delete_build_message">Build “%1$s” will be permanently deleted.</string>
+    <string name="build_deleted">Build deleted</string>
+    <string name="build_renamed">Build renamed</string>
+    <string name="build_delete_error">Could not delete the build</string>
+    <string name="build_rename_error">Could not rename the build</string>
+    <string name="build_detail_title">Build details</string>
+    <string name="build_detail_format">ID: %1$d\nFrame ID: %2$d\nMotor ID: %3$d\nPropeller ID: %4$d\nBattery ID: %5$d\nController ID: %6$d\nCamera ID: %7$d\nWeight: %8$.1f g\nPrice: %9$.2f units\nFlight time: %10$.1f min\nCreated: %11$s</string>
+    <string name="estimated_calculation_note">Estimate only; battery performance assumes an 8C discharge rate.</string>
+    <string name="device_events_default">Device events: none yet</string>
+    <string name="battery_low_status">Battery is low</string>
+    <string name="airplane_mode_on_status">Airplane mode enabled</string>
+    <string name="airplane_mode_off_status">Airplane mode disabled</string>
+    <string name="start_music">Start background audio</string>
+    <string name="stop_music">Stop audio</string>
+    <string name="music_started">Background audio started</string>
+    <string name="music_stopped">Background audio stopped</string>
+    <string name="music_permission_required">Allow notifications to start the service</string>
+    <string name="music_notification_title">DroneForge: background audio</string>
+    <string name="music_notification_text">MediaPlayer playback demo</string>
+    <string name="music_notification_channel">Background audio</string>
+    <string name="export_report">Export report</string>
+    <string name="open_report">Open report</string>
+    <string name="share_build">Share build</string>
+    <string name="open_parts_store">Open parts store</string>
+    <string name="report_not_opened">The report content will appear here after opening the file.</string>
+    <string name="report_saved_both">Internal and external report copies saved.</string>
+    <string name="report_internal_copy_saved">Internal report copy saved</string>
+    <string name="report_open_error">Could not open the report</string>
+    <string name="report_export_error">Could not export the report</string>
+    <string name="report_internal_missing">Export the report to internal storage first</string>
+    <string name="share_chooser_title">Share build report</string>
+    <string name="store_not_found">No app found to open the parts store website</string>
+    <string name="propeller_animation">Spinning propeller</string>
+    <string name="start_motors">Start motors</string>
+    <string name="stop_motors">Stop motors</string>
+    <string name="motors_stopped">Motors stopped</string>
+    <string name="motor_power_percentage">Motor power: %1$d%%</string>
+    <string name="motor_sound_started">Motors started, audio power %1$d%%</string>
+    <string name="motor_sound_fallback">Playing a system sound. Add motor_start.mp3 to res/raw for motor audio.</string>
+    <string name="motor_sound_unavailable">Could not load motor audio or the system fallback</string>
+    <string name="motor_power_zero">Set motor power above 0% in the Builder</string>
+    <string name="video_lesson">Video lesson: Building a drone</string>
+    <string name="video_resource_missing">Video not added yet. Place drone_build_tutorial.mp4 in app/src/main/res/raw/ and rebuild.</string>
+    <string name="video_playback_error">Could not play the video. Check that it is MP4 (H.264/AAC).</string>
+    <string name="play_2d_game">Play 2D game</string>
+    <string name="game_choose_build">Choose a build for the flight</string>
+    <string name="game_without_build">Fly without a build</string>
+    <string name="game_score">Score: %1$d</string>
+    <string name="game_motor_power">Power: %1$d%%</string>
+    <string name="game_over">Game over</string>
+    <string name="game_restart">Play again</string>
+    <string name="game_result_title">Flight result</string>
+    <string name="game_result_message">Your score: %1$d. Enter a pilot name for the leaderboard.</string>
+    <string name="game_pilot_name_hint">Pilot name</string>
+    <string name="game_pilot_name_required">Enter a pilot name</string>
+    <string name="game_save_result">Save result</string>
+    <string name="game_save_failed">Could not save the result to the flight log</string>
+    <string name="game_result_saved">Result saved to the flight log</string>
+    <string name="profile_categories_heading">Part categories (ListView example)</string>
+    <string name="flight_leaderboard_heading">Leaderboard — top flights</string>
+    <string name="flight_logs_empty">No entries yet. Play to appear in the leaderboard.</string>
+    <string name="flight_log_primary">%1$d. %2$s — %3$d pts</string>
+    <string name="flight_log_secondary">%1$s · %2$s</string>
+    <string name="flight_log_deleted_build">Build #%1$d (deleted)</string>
+    <string name="watch_3d_model">View 3D model</string>
+    <string name="model_auto_rotate">Auto-rotate</string>
+    <string name="model_auto_rotate_on">Auto: on</string>
+    <string name="model_reset">Reset</string>
+    <string name="model_hide_axes">Hide axes</string>
+    <string name="model_show_axes">Show axes</string>
+    <string name="model_3d_touch_hint">Drag the drone to rotate it. Axes: X — red, Y — green, Z — blue.</string>
+    <string name="builder_reset_done">Selection reset</string>
+    <string name="confirm_delete_part_title">Delete part?</string>
+    <string name="confirm_delete_part_message">Part “%1$s” will be removed from the catalog.</string>
+    <plurals name="part_count">
+        <item quantity="one">%1$d part found</item>
+        <item quantity="other">%1$d parts found</item>
+    </plurals>
+    <string name="price_format">Price: %1$.2f</string>
+    <string name="weight_format">Weight: %1$.1f g</string>
+    <string name="thrust_format">Thrust: %1$.0f g</string>
+    <string name="capacity_format">Capacity: %1$d mAh</string>
+    <string name="category_unknown">Unknown category</string>
+    <string name="part_category_line">Category: %1$s</string>
+    <string name="price_weight_format">%1$.2f • %2$.1f g</string>
+    <string-array name="app_language_tags">
+        <item>kk</item>
+        <item>ru</item>
+        <item>en</item>
+    </string-array>
+    <string-array name="app_language_labels">
+        <item>@string/language_kk</item>
+        <item>@string/language_ru</item>
+        <item>@string/language_en</item>
+    </string-array>
+    <string name="catalog_screen_title">Parts Catalog</string>
+    <string name="builder_screen_title">Drone Builder</string>
+    <string name="simulator_screen_title">Flight Simulator</string>
+    <string name="my_builds_screen_title">My Builds</string>
+    <string name="profile_screen_title">Pilot Profile</string>
+    <string name="no_camera">No camera</string>
+    <string name="frame_type_summary_format">Frame type: %1$s\n%2$s</string>
+    <string name="calculator_missing_parts">Choose a frame, motor, propeller, battery, and controller to calculate.</string>
+    <string name="compatibility_low_thrust">Thrust is below twice the drone weight; there may not be enough power for a safe take-off.</string>
+    <string name="compatibility_weak_battery">The battery may be too weak for the motors (estimated %1$.1f A vs. %2$.1f A).</string>
+    <string name="compatibility_ok">No obvious compatibility issues found.</string>
+    <string name="build_report_format">DroneForge — Build Report\nName: %1$s\nID: %2$d\nFrame ID: %3$d\nMotor ID: %4$d\nPropeller ID: %5$d\nBattery ID: %6$d\nFlight controller ID: %7$d\nCamera ID: %8$d\nWeight: %9$.1f g\nPrice: %10$.2f units\nFlight time: %11$.1f min\nCreated: %12$s\n</string>
+    <string name="report_external_save_failed">Internal copy saved: %1$s\nExternal copy is unavailable.</string>
+    <string name="invalid_build_data">Could not open build: data is missing</string>
+    <string name="achievement_heading">Achievements</string>
+    <string name="achievement_first_build">First build</string>
+    <string name="achievement_five_builds">5 builds</string>
+    <string name="achievement_game_score">Score 1,000 points in one flight</string>
+    <string name="achievement_video_watched">Watched the video lesson</string>
+    <string name="achievement_unlocked">Achievement unlocked: %1$s</string>
+    <string name="achievement_status_done">unlocked</string>
+    <string name="achievement_status_locked">locked</string>
+    <string name="achievement_list_row">• %1$s — %2$s</string>
+    <string name="level_rookie">Rookie</string>
+    <string name="level_pilot">Pilot</string>
+    <string name="level_ace">Ace</string>
+    <string name="dark_mode_label">Dark theme</string>
+    <string name="language_label">App language</string>
+    <string name="language_select">Change language</string>
+    <string name="language_kk">Қазақша</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_en">English</string>
+    <string name="logout_button">Log out</string>
+    <string name="pilot_name_fallback">Pilot</string>
+    <string name="profile_pilot_name_format">Pilot: %1$s</string>
+    <string name="profile_level_format">Level: %1$s</string>
+    <string name="profile_experience_max">Experience: %1$d XP · maximum level</string>
+    <string name="profile_experience_progress">Experience: %1$d / %2$d XP to next level</string>
+    <string name="category_stats_title">Parts by category:\n</string>
+    <string name="category_stats_line">%1$s (%2$d) · avg. price %3$.2f</string>
+    <string name="part_menu_description">Part actions</string>
+    <string name="part_menu_glyph">⋮</string>
+    <string name="report_saved_both_details">Internal copy: %1$s\nExternal copy: %2$s</string>
+    <string-array name="part_category_filters">
+        <item>@string/category_all</item>
+        <item>@string/category_frame</item>
+        <item>@string/category_motor</item>
+        <item>@string/category_prop</item>
+        <item>@string/category_battery</item>
+        <item>@string/category_fc</item>
+        <item>@string/category_camera</item>
+    </string-array>
+    <string-array name="part_category_keys">
+        <item></item>
+        <item>frame</item>
+        <item>motor</item>
+        <item>prop</item>
+        <item>battery</item>
+        <item>fc</item>
+        <item>camera</item>
+    </string-array>
+</resources>

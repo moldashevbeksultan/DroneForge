@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DroneForge" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/drone_blue</item>
+        <item name="colorPrimaryContainer">@color/drone_blue_dark</item>
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/drone_blue_dark</item>
+    </style>
+
+    <style name="Theme.DroneForge.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/avd_drone_logo</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.DroneForge</item>
+    </style>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/sort_menu"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_sort_price"
+                android:title="@string/sort_by_price" />
+            <item
+                android:id="@+id/action_sort_weight"
+                android:title="@string/sort_by_weight" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/settings_menu"
+        app:showAsAction="never" />
+</menu>

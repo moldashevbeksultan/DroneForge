@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="20dp">
+
+        <TextView
+            android:id="@+id/textSimulatorMotorPower"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/propellerTopLeft"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:contentDescription="@string/propeller_animation"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_part_prop"
+                    app:tint="@color/drone_blue" />
+
+                <ImageView
+                    android:id="@+id/propellerTopRight"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:contentDescription="@string/propeller_animation"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_part_prop"
+                    app:tint="@color/drone_blue" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/propellerBottomLeft"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:contentDescription="@string/propeller_animation"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_part_prop"
+                    app:tint="@color/drone_blue" />
+
+                <ImageView
+                    android:id="@+id/propellerBottomRight"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:contentDescription="@string/propeller_animation"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_part_prop"
+                    app:tint="@color/drone_blue" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textMotorSoundStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="@string/motors_stopped" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonPlayGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/play_2d_game" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonWatch3d"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/watch_3d_model" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonStartMotors"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/start_motors" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonStopMotors"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stop_motors" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonVideoLesson"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/video_lesson" />
+
+        <TextView
+            android:id="@+id/textVideoStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="@string/video_resource_missing" />
+
+        <VideoView
+            android:id="@+id/videoTutorial"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,62 @@
+{
+  "name": "droneforge-desktop",
+  "productName": "DroneForge",
+  "version": "1.0.0",
+  "private": true,
+  "author": "DroneForge",
+  "description": "DroneForge desktop app for Windows",
+  "main": "main.js",
+  "scripts": {
+    "start": "node launch-electron.js",
+    "dist": "electron-builder --win",
+    "dist:nsis": "electron-builder --win nsis --x64",
+    "dist:portable": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.droneforge.desktop",
+    "productName": "DroneForge",
+    "asar": true,
+    "directories": {
+      "output": "dist",
+      "buildResources": "icons"
+    },
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "manifest.json",
+      "service-worker.js",
+      "main.js",
+      "data/**/*",
+      "icons/icon-192.png",
+      "icons/icon-512.png"
+    ],
+    "win": {
+      "icon": "icons/droneforge.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "nsis": {
+      "artifactName": "${productName}-${version}-Setup-${arch}.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-Portable-${arch}.${ext}"
+    }
+  }
+}

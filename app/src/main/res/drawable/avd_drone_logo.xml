@@ -1,0 +1,6 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/vd_drone_logo">
+    <target
+        android:name="drone"
+        android:animation="@animator/drone_logo_rotation" />
+</animated-vector>

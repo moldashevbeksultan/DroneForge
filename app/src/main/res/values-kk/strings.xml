@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroneForge</string>
+    <string name="login_title">Ұшқыштың кіруі</string>
+    <string name="pilot_name_hint">Ұшқыштың аты</string>
+    <string name="login_button">Құрастыруды бастау</string>
+    <string name="lifecycle_events">Өмірлік цикл оқиғалары:</string>
+    <string name="lifecycle_event_create">Құрылды</string>
+    <string name="lifecycle_event_start">Іске қосылды</string>
+    <string name="lifecycle_event_resume">Жалғастырылды</string>
+    <string name="lifecycle_event_pause">Уақытша тоқтатылды</string>
+    <string name="lifecycle_event_stop">Тоқтатылды</string>
+    <string name="lifecycle_event_destroy">Жойылды</string>
+    <string name="enter_pilot_name">Ұшқыштың атын енгізіңіз</string>
+    <string name="catalog">Каталог</string>
+    <string name="builder">Құрастырғыш</string>
+    <string name="simulator">Симулятор</string>
+    <string name="my_builds">Менің жинақтарым</string>
+    <string name="profile">Профиль</string>
+    <string name="category_all">Барлық санат</string>
+    <string name="category_frame">Рама</string>
+    <string name="category_motor">Қозғалтқыш</string>
+    <string name="category_prop">Пропеллер</string>
+    <string name="category_battery">Аккумулятор</string>
+    <string name="category_fc">Ұшу контроллері</string>
+    <string name="category_camera">Камера</string>
+    <string name="sort_menu">Сұрыптау</string>
+    <string name="sort_by_price">Бағасы бойынша</string>
+    <string name="sort_by_weight">Салмағы бойынша</string>
+    <string name="settings_menu">Баптаулар</string>
+    <string name="part_details">Толығырақ</string>
+    <string name="copy_part_name">Атауын көшіру</string>
+    <string name="add_to_favorites">Таңдаулыларға қосу</string>
+    <string name="delete_part">Жою</string>
+    <string name="back_button">Артқа</string>
+    <string name="part_name_copied">Атауы көшірілді</string>
+    <string name="part_added_favorite">Таңдаулыларға қосылды</string>
+    <string name="part_deleted">Бөлшек жойылды</string>
+    <string name="part_not_deleted">Бөлшекті жою мүмкін болмады</string>
+    <string name="settings_coming_soon">Баптаулар кейінірек қолжетімді болады</string>
+    <string name="invalid_part_data">Бөлшекті ашу мүмкін болмады: деректер жоқ</string>
+    <string name="clipboard_unavailable">Алмасу буфері қолжетімсіз</string>
+    <string name="part_id_format">ID: %1$d</string>
+    <string name="image_placeholder_format">Уақытша сурет кілті: %1$s</string>
+    <string name="builder_intro">Құрамдастарды таңдаңыз. Бір қозғалтқыштың салмағы төрт рет есептеледі.</string>
+    <string name="select_frame">Рама</string>
+    <string name="select_motor">Қозғалтқыш (бір сәулеге)</string>
+    <string name="select_prop">Пропеллер жинағы</string>
+    <string name="select_battery">Аккумулятор</string>
+    <string name="select_fc">Ұшу контроллері</string>
+    <string name="select_camera">Камера (міндетті емес)</string>
+    <string name="frame_type">Рама түрі</string>
+    <string name="frame_type_x">X</string>
+    <string name="frame_type_h">H</string>
+    <string name="frame_type_cinewhoop">Cinewhoop</string>
+    <string name="module_gps">GPS модулі</string>
+    <string name="module_fpv">FPV модулі</string>
+    <string name="module_lights">Жарық</string>
+    <string name="night_mode_on">Түнгі жарық қосылды</string>
+    <string name="night_mode_off">Түнгі жарық өшірілді</string>
+    <string name="motor_power_format">Қозғалтқыш қуаты: %1$d%%</string>
+    <string name="schedule_flight">Ұшуды жоспарлау</string>
+    <string name="flight_not_scheduled">Ұшу әлі жоспарланған жоқ</string>
+    <string name="scheduled_flight_format">Ұшу жоспарланды: %1$s</string>
+    <string name="build_summary_title">Жинақ есебі</string>
+    <string name="build_summary_format">Салмағы: %1$.1f г\nТарту күші: %2$.0f г\nҰшу уақыты: %3$.1f мин\nБағасы: %4$.2f бірлік\n\nҮйлесімділігі:\n%5$s</string>
+    <string name="build_button">Құрастыру</string>
+    <string name="reset_builder">Таңдауды тазарту</string>
+    <string name="reset_builder_title">Таңдалған бөлшектерді тазарту керек пе?</string>
+    <string name="reset_builder_message">Барлық таңдалған құрамдастар мен параметрлер бастапқы мәндеріне қайтарылады.</string>
+    <string name="cancel_button">Болдырмау</string>
+    <string name="confirm_button">Растау</string>
+    <string name="builder_choose_required">Раманы, қозғалтқышты, пропеллерді, аккумуляторды және контроллерді таңдаңыз.</string>
+    <string name="build_name_title">Жинақ атауы</string>
+    <string name="build_name_hint">Мысалы, SkyRacer</string>
+    <string name="build_name_empty">Жинақ атауын енгізіңіз</string>
+    <string name="assembly_progress">Құрастырылуда…</string>
+    <string name="build_saved">Жинақ сақталды</string>
+    <string name="build_save_error">Жинақты сақтау мүмкін болмады</string>
+    <string name="my_builds_empty">Әзірше сақталған жинақтар жоқ</string>
+    <string name="build_rename">Атауын өзгерту</string>
+    <string name="build_delete">Жинақты жою</string>
+    <string name="delete_build_title">Жинақ жойылсын ба?</string>
+    <string name="delete_build_message">«%1$s» жинағы біржола жойылады.</string>
+    <string name="build_deleted">Жинақ жойылды</string>
+    <string name="build_renamed">Жинақ атауы өзгертілді</string>
+    <string name="build_delete_error">Жинақты жою мүмкін болмады</string>
+    <string name="build_rename_error">Жинақ атауын өзгерту мүмкін болмады</string>
+    <string name="build_detail_title">Жинақ мәліметтері</string>
+    <string name="build_detail_format">ID: %1$d\nРама ID: %2$d\nҚозғалтқыш ID: %3$d\nПропеллер ID: %4$d\nАккумулятор ID: %5$d\nКонтроллер ID: %6$d\nКамера ID: %7$d\nСалмағы: %8$.1f г\nБағасы: %9$.2f бірлік\nҰшу уақыты: %10$.1f мин\nҚұрылған күні: %11$s</string>
+    <string name="estimated_calculation_note">Шамамен есеп; аккумулятор үшін 8C разряд жылдамдығы алынған.</string>
+    <string name="device_events_default">Құрылғы оқиғалары: әзірше жоқ</string>
+    <string name="battery_low_status">Аккумулятор заряды төмен</string>
+    <string name="airplane_mode_on_status">Ұшақ режимі қосылды</string>
+    <string name="airplane_mode_off_status">Ұшақ режимі өшірілді</string>
+    <string name="start_music">Фондық дыбысты қосу</string>
+    <string name="stop_music">Дыбысты тоқтату</string>
+    <string name="music_started">Фондық дыбыс қосылды</string>
+    <string name="music_stopped">Фондық дыбыс тоқтатылды</string>
+    <string name="music_permission_required">Қызметті іске қосу үшін хабарландыруларға рұқсат беріңіз</string>
+    <string name="music_notification_title">DroneForge: фондық дыбыс</string>
+    <string name="music_notification_text">MediaPlayer ойнату үлгісі</string>
+    <string name="music_notification_channel">Фондық дыбыс</string>
+    <string name="export_report">Есепті экспорттау</string>
+    <string name="open_report">Есепті ашу</string>
+    <string name="share_build">Жинақты бөлісу</string>
+    <string name="open_parts_store">Бөлшектер дүкенін ашу</string>
+    <string name="report_not_opened">Файл ашылғаннан кейін есеп мазмұны осында көрсетіледі.</string>
+    <string name="report_saved_both">Есептің ішкі және сыртқы көшірмелері сақталды.</string>
+    <string name="report_internal_copy_saved">Есептің ішкі көшірмесі сақталды</string>
+    <string name="report_open_error">Есепті ашу мүмкін болмады</string>
+    <string name="report_export_error">Есепті экспорттау мүмкін болмады</string>
+    <string name="report_internal_missing">Алдымен есепті ішкі жадқа экспорттаңыз</string>
+    <string name="share_chooser_title">Жинақ есебін бөлісу</string>
+    <string name="store_not_found">Дүкен сайтын ашатын қолданба табылмады</string>
+    <string name="propeller_animation">Айналып тұрған пропеллер</string>
+    <string name="start_motors">Қозғалтқыштарды қосу</string>
+    <string name="stop_motors">Қозғалтқыштарды тоқтату</string>
+    <string name="motors_stopped">Қозғалтқыштар тоқтатылды</string>
+    <string name="motor_power_percentage">Қозғалтқыш қуаты: %1$d%%</string>
+    <string name="motor_sound_started">Қозғалтқыштар қосылды, дыбыс деңгейі %1$d%%</string>
+    <string name="motor_sound_fallback">Жүйелік дыбыс ойнатылуда. Қозғалтқыш дыбысы үшін res/raw ішіне motor_start.mp3 қосыңыз.</string>
+    <string name="motor_sound_unavailable">Қозғалтқыш дыбысын немесе жүйелік дыбысты жүктеу мүмкін болмады</string>
+    <string name="motor_power_zero">Құрастырғышта қозғалтқыш қуатын 0%-дан жоғары қойыңыз</string>
+    <string name="video_lesson">«Дронды құрастыру» бейнесабағы</string>
+    <string name="video_resource_missing">Бейне әлі қосылмаған. drone_build_tutorial.mp4 файлын app/src/main/res/raw/ ішіне салып, қолданбаны қайта құрастырыңыз.</string>
+    <string name="video_playback_error">Бейнені ойнату мүмкін болмады. MP4 (H.264/AAC) пішімін тексеріңіз.</string>
+    <string name="play_2d_game">2D ойынын ойнау</string>
+    <string name="game_choose_build">Ұшу үшін жинақты таңдаңыз</string>
+    <string name="game_without_build">Жинақсыз ұшу</string>
+    <string name="game_score">Ұпай: %1$d</string>
+    <string name="game_motor_power">Қуат: %1$d%%</string>
+    <string name="game_over">Ойын аяқталды</string>
+    <string name="game_restart">Қайта ойнау</string>
+    <string name="game_result_title">Ұшу нәтижесі</string>
+    <string name="game_result_message">Нәтиже: %1$d. Көшбасшылар кестесі үшін ұшқыштың атын енгізіңіз.</string>
+    <string name="game_pilot_name_hint">Ұшқыштың аты</string>
+    <string name="game_pilot_name_required">Ұшқыштың атын енгізіңіз</string>
+    <string name="game_save_result">Нәтижені сақтау</string>
+    <string name="game_save_failed">Нәтижені ұшу журналына сақтау мүмкін болмады</string>
+    <string name="game_result_saved">Нәтиже ұшу журналына сақталды</string>
+    <string name="profile_categories_heading">Бөлшек санаттары (ListView мысалы)</string>
+    <string name="flight_leaderboard_heading">Көшбасшылар кестесі — үздік ұшулар</string>
+    <string name="flight_logs_empty">Әзірше жазба жоқ. Кестеге кіру үшін ойнаңыз.</string>
+    <string name="flight_log_primary">%1$d. %2$s — %3$d</string>
+    <string name="flight_log_secondary">%1$s · %2$s</string>
+    <string name="flight_log_deleted_build">Жинақ #%1$d (жойылған)</string>
+    <string name="watch_3d_model">3D үлгіні көру</string>
+    <string name="model_auto_rotate">Автоматты айналдыру</string>
+    <string name="model_auto_rotate_on">Авто: қосулы</string>
+    <string name="model_reset">Қалпына келтіру</string>
+    <string name="model_hide_axes">Осьтерді жасыру</string>
+    <string name="model_show_axes">Осьтерді көрсету</string>
+    <string name="model_3d_touch_hint">Дронды саусақпен сүйреп бұрыңыз. Осьтер: X — қызыл, Y — жасыл, Z — көк.</string>
+    <string name="builder_reset_done">Таңдау тазартылды</string>
+    <string name="confirm_delete_part_title">Бөлшекті жою керек пе?</string>
+    <string name="confirm_delete_part_message">«%1$s» бөлшегі каталогтан жойылады.</string>
+    <plurals name="part_count">
+        <item quantity="one">%1$d бөлшек табылды</item>
+        <item quantity="other">%1$d бөлшек табылды</item>
+    </plurals>
+    <string name="price_format">Бағасы: %1$.2f</string>
+    <string name="weight_format">Салмағы: %1$.1f г</string>
+    <string name="thrust_format">Тарту күші: %1$.0f г</string>
+    <string name="capacity_format">Сыйымдылығы: %1$d мА·сағ</string>
+    <string name="category_unknown">Белгісіз санат</string>
+    <string name="part_category_line">Санат: %1$s</string>
+    <string name="price_weight_format">%1$.2f • %2$.1f г</string>
+    <string-array name="app_language_tags">
+        <item>kk</item>
+        <item>ru</item>
+        <item>en</item>
+    </string-array>
+    <string-array name="app_language_labels">
+        <item>@string/language_kk</item>
+        <item>@string/language_ru</item>
+        <item>@string/language_en</item>
+    </string-array>
+    <string name="catalog_screen_title">Бөлшектер каталогы</string>
+    <string name="builder_screen_title">Дрон құрастырғыш</string>
+    <string name="simulator_screen_title">Ұшу симуляторы</string>
+    <string name="my_builds_screen_title">Менің жинақтарым</string>
+    <string name="profile_screen_title">Ұшқыш профилі</string>
+    <string name="no_camera">Камерасыз</string>
+    <string name="frame_type_summary_format">Рама түрі: %1$s\n%2$s</string>
+    <string name="calculator_missing_parts">Есептеу үшін рама, қозғалтқыш, пропеллер, аккумулятор және контроллерді таңдаңыз.</string>
+    <string name="compatibility_low_thrust">Тарту күші дрон салмағынан екі есе аз — қауіпсіз ұшуға қуат жетпеуі мүмкін.</string>
+    <string name="compatibility_weak_battery">Аккумулятор қозғалтқыштарға әлсіз болуы мүмкін (есептік мәні: %1$.1f А, қажеті: %2$.1f А).</string>
+    <string name="compatibility_ok">Айқын үйлесімділік мәселелері табылмады.</string>
+    <string name="build_report_format">DroneForge — Жинақ есебі\nАтауы: %1$s\nID: %2$d\nРама ID: %3$d\nҚозғалтқыш ID: %4$d\nПропеллер ID: %5$d\nАккумулятор ID: %6$d\nҰшу контроллері ID: %7$d\nКамера ID: %8$d\nСалмағы: %9$.1f г\nБағасы: %10$.2f бірлік\nҰшу уақыты: %11$.1f мин\nҚұрылған күні: %12$s\n</string>
+    <string name="report_external_save_failed">Ішкі көшірме сақталды: %1$s\nСыртқы көшірме қолжетімсіз.</string>
+    <string name="invalid_build_data">Жинақты ашу мүмкін болмады: деректер жоқ</string>
+    <string name="achievement_heading">Жетістіктер</string>
+    <string name="achievement_first_build">Алғашқы жинақ</string>
+    <string name="achievement_five_builds">5 жинақ</string>
+    <string name="achievement_game_score">Бір ұшуда 1000 ұпай жинау</string>
+    <string name="achievement_video_watched">Бейнесабақ қаралды</string>
+    <string name="achievement_unlocked">Жетістік ашылды: %1$s</string>
+    <string name="achievement_status_done">алынды</string>
+    <string name="achievement_status_locked">алынбады</string>
+    <string name="achievement_list_row">• %1$s — %2$s</string>
+    <string name="level_rookie">Жаңадан бастаушы</string>
+    <string name="level_pilot">Ұшқыш</string>
+    <string name="level_ace">Ас</string>
+    <string name="dark_mode_label">Қараңғы тақырып</string>
+    <string name="language_label">Қолданба тілі</string>
+    <string name="language_select">Тілді өзгерту</string>
+    <string name="language_kk">Қазақша</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_en">English</string>
+    <string name="logout_button">Шығу</string>
+    <string name="pilot_name_fallback">Ұшқыш</string>
+    <string name="profile_pilot_name_format">Ұшқыш: %1$s</string>
+    <string name="profile_level_format">Деңгей: %1$s</string>
+    <string name="profile_experience_max">Тәжірибе: %1$d XP · ең жоғары деңгей</string>
+    <string name="profile_experience_progress">Тәжірибе: келесі деңгейге дейін %1$d / %2$d XP</string>
+    <string name="category_stats_title">Бөлшектердің санаттар бойынша статистикасы:\n</string>
+    <string name="category_stats_line">%1$s (%2$d) · орташа баға %3$.2f</string>
+    <string name="part_menu_description">Бөлшек әрекеттері</string>
+    <string name="part_menu_glyph">⋮</string>
+    <string name="report_saved_both_details">Ішкі көшірме: %1$s\nСыртқы көшірме: %2$s</string>
+    <string-array name="part_category_filters">
+        <item>@string/category_all</item>
+        <item>@string/category_frame</item>
+        <item>@string/category_motor</item>
+        <item>@string/category_prop</item>
+        <item>@string/category_battery</item>
+        <item>@string/category_fc</item>
+        <item>@string/category_camera</item>
+    </string-array>
+    <string-array name="part_category_keys">
+        <item></item>
+        <item>frame</item>
+        <item>motor</item>
+        <item>prop</item>
+        <item>battery</item>
+        <item>fc</item>
+        <item>camera</item>
+    </string-array>
+</resources>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroneForge</string>
+    <string name="login_title">Вход пилота</string>
+    <string name="pilot_name_hint">Имя пилота</string>
+    <string name="login_button">Начать сборку</string>
+    <string name="lifecycle_events">События жизненного цикла:</string>
+    <string name="lifecycle_event_create">Создано</string>
+    <string name="lifecycle_event_start">Запущено</string>
+    <string name="lifecycle_event_resume">Возобновлено</string>
+    <string name="lifecycle_event_pause">Приостановлено</string>
+    <string name="lifecycle_event_stop">Остановлено</string>
+    <string name="lifecycle_event_destroy">Уничтожено</string>
+    <string name="enter_pilot_name">Введите имя пилота</string>
+    <string name="catalog">Каталог</string>
+    <string name="builder">Конструктор</string>
+    <string name="simulator">Симулятор</string>
+    <string name="my_builds">Мои сборки</string>
+    <string name="profile">Профиль</string>
+    <string name="category_all">Все категории</string>
+    <string name="category_frame">Рама</string>
+    <string name="category_motor">Мотор</string>
+    <string name="category_prop">Пропеллер</string>
+    <string name="category_battery">Аккумулятор</string>
+    <string name="category_fc">Полётный контроллер</string>
+    <string name="category_camera">Камера</string>
+    <string name="sort_menu">Сортировка</string>
+    <string name="sort_by_price">По цене</string>
+    <string name="sort_by_weight">По весу</string>
+    <string name="settings_menu">Настройки</string>
+    <string name="part_details">Подробнее</string>
+    <string name="copy_part_name">Скопировать название</string>
+    <string name="add_to_favorites">В избранное</string>
+    <string name="delete_part">Удалить</string>
+    <string name="back_button">Назад</string>
+    <string name="part_name_copied">Название скопировано</string>
+    <string name="part_added_favorite">Добавлено в избранное</string>
+    <string name="part_deleted">Деталь удалена</string>
+    <string name="part_not_deleted">Не удалось удалить деталь</string>
+    <string name="settings_coming_soon">Настройки появятся позже</string>
+    <string name="invalid_part_data">Не удалось открыть деталь: данные отсутствуют</string>
+    <string name="clipboard_unavailable">Буфер обмена недоступен</string>
+    <string name="part_id_format">ID: %1$d</string>
+    <string name="image_placeholder_format">Ключ изображения-заглушки: %1$s</string>
+    <string name="builder_intro">Выберите компоненты. Вес одного мотора учитывается четыре раза.</string>
+    <string name="select_frame">Рама</string>
+    <string name="select_motor">Мотор (для одного луча)</string>
+    <string name="select_prop">Набор пропеллеров</string>
+    <string name="select_battery">Аккумулятор</string>
+    <string name="select_fc">Полётный контроллер</string>
+    <string name="select_camera">Камера (необязательно)</string>
+    <string name="frame_type">Тип рамы</string>
+    <string name="frame_type_x">X</string>
+    <string name="frame_type_h">H</string>
+    <string name="frame_type_cinewhoop">Cinewhoop</string>
+    <string name="module_gps">GPS-модуль</string>
+    <string name="module_fpv">FPV-модуль</string>
+    <string name="module_lights">Подсветка</string>
+    <string name="night_mode_on">Ночной режим включён</string>
+    <string name="night_mode_off">Ночной режим выключен</string>
+    <string name="motor_power_format">Мощность моторов: %1$d%%</string>
+    <string name="schedule_flight">Запланировать полёт</string>
+    <string name="flight_not_scheduled">Полёт ещё не запланирован</string>
+    <string name="scheduled_flight_format">Полёт запланирован: %1$s</string>
+    <string name="build_summary_title">Расчёт сборки</string>
+    <string name="build_summary_format">Вес: %1$.1f г\nТяга: %2$.0f г\nВремя полёта: %3$.1f мин\nЦена: %4$.2f у.е.\n\nСовместимость:\n%5$s</string>
+    <string name="build_button">Собрать</string>
+    <string name="reset_builder">Сбросить выбор</string>
+    <string name="reset_builder_title">Сбросить выбор деталей?</string>
+    <string name="reset_builder_message">Все выбранные компоненты и параметры будут возвращены к начальным значениям.</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="confirm_button">Подтвердить</string>
+    <string name="builder_choose_required">Выберите раму, мотор, пропеллер, батарею и контроллер.</string>
+    <string name="build_name_title">Название сборки</string>
+    <string name="build_name_hint">Например, SkyRacer</string>
+    <string name="build_name_empty">Введите название сборки</string>
+    <string name="assembly_progress">Идёт сборка…</string>
+    <string name="build_saved">Сборка сохранена</string>
+    <string name="build_save_error">Не удалось сохранить сборку</string>
+    <string name="my_builds_empty">Сохранённых сборок пока нет</string>
+    <string name="build_rename">Переименовать</string>
+    <string name="build_delete">Удалить сборку</string>
+    <string name="delete_build_title">Удалить сборку?</string>
+    <string name="delete_build_message">Сборка «%1$s» будет удалена без возможности восстановления.</string>
+    <string name="build_deleted">Сборка удалена</string>
+    <string name="build_renamed">Название сборки обновлено</string>
+    <string name="build_delete_error">Не удалось удалить сборку</string>
+    <string name="build_rename_error">Не удалось переименовать сборку</string>
+    <string name="build_detail_title">Детали сборки</string>
+    <string name="build_detail_format">ID: %1$d\nРама ID: %2$d\nМотор ID: %3$d\nПропеллер ID: %4$d\nБатарея ID: %5$d\nКонтроллер ID: %6$d\nКамера ID: %7$d\nВес: %8$.1f г\nЦена: %9$.2f у.е.\nВремя полёта: %10$.1f мин\nСоздано: %11$s</string>
+    <string name="estimated_calculation_note">Расчёт приблизительный; батарея оценивается по условному разряду 8C.</string>
+    <string name="device_events_default">События устройства: пока нет</string>
+    <string name="battery_low_status">Низкий заряд батареи</string>
+    <string name="airplane_mode_on_status">Режим полёта включён</string>
+    <string name="airplane_mode_off_status">Режим полёта выключен</string>
+    <string name="start_music">Запустить фоновый звук</string>
+    <string name="stop_music">Остановить звук</string>
+    <string name="music_started">Фоновый звук запущен</string>
+    <string name="music_stopped">Фоновый звук остановлен</string>
+    <string name="music_permission_required">Для запуска сервиса разрешите уведомления</string>
+    <string name="music_notification_title">DroneForge: фоновый звук</string>
+    <string name="music_notification_text">Демонстрационное воспроизведение MediaPlayer</string>
+    <string name="music_notification_channel">Фоновый звук</string>
+    <string name="export_report">Экспорт отчёта</string>
+    <string name="open_report">Открыть отчёт</string>
+    <string name="share_build">Поделиться сборкой</string>
+    <string name="open_parts_store">Открыть магазин деталей</string>
+    <string name="report_not_opened">Содержимое отчёта появится здесь после открытия файла.</string>
+    <string name="report_saved_both">Внутренняя и внешняя копии отчёта сохранены.</string>
+    <string name="report_internal_copy_saved">Внутренняя копия отчёта сохранена</string>
+    <string name="report_open_error">Не удалось открыть отчёт</string>
+    <string name="report_export_error">Не удалось экспортировать отчёт</string>
+    <string name="report_internal_missing">Сначала экспортируйте отчёт во внутреннюю память</string>
+    <string name="share_chooser_title">Поделиться отчётом о сборке</string>
+    <string name="store_not_found">Не найдено приложение для открытия сайта магазина</string>
+    <string name="propeller_animation">Вращающийся пропеллер</string>
+    <string name="start_motors">Запуск моторов</string>
+    <string name="stop_motors">Остановить моторы</string>
+    <string name="motors_stopped">Моторы остановлены</string>
+    <string name="motor_power_percentage">Мощность моторов: %1$d%%</string>
+    <string name="motor_sound_started">Моторы запущены, мощность звука %1$d%%</string>
+    <string name="motor_sound_fallback">Играет системный звук-заглушка. Добавьте motor_start.mp3 в res/raw для звука мотора.</string>
+    <string name="motor_sound_unavailable">Не удалось загрузить звук мотора или системную заглушку</string>
+    <string name="motor_power_zero">Установите мощность моторов выше 0% в Конструкторе</string>
+    <string name="video_lesson">Видеоурок «Как собрать дрон»</string>
+    <string name="video_resource_missing">Видео пока не добавлено. Поместите файл drone_build_tutorial.mp4 в app/src/main/res/raw/ и пересоберите приложение.</string>
+    <string name="video_playback_error">Не удалось воспроизвести видео. Проверьте формат MP4 (H.264/AAC).</string>
+    <string name="play_2d_game">Играть в 2D</string>
+    <string name="game_choose_build">Выберите сборку для полёта</string>
+    <string name="game_without_build">Без привязки к сборке</string>
+    <string name="game_score">Счёт: %1$d</string>
+    <string name="game_motor_power">Мощность: %1$d%%</string>
+    <string name="game_over">Игра окончена</string>
+    <string name="game_restart">Заново</string>
+    <string name="game_result_title">Результат полёта</string>
+    <string name="game_result_message">Результат: %1$d. Введите имя пилота для таблицы лидеров.</string>
+    <string name="game_pilot_name_hint">Имя пилота</string>
+    <string name="game_pilot_name_required">Введите имя пилота</string>
+    <string name="game_save_result">Сохранить результат</string>
+    <string name="game_save_failed">Не удалось сохранить результат в журнал полётов</string>
+    <string name="game_result_saved">Результат сохранён в журнал полётов</string>
+    <string name="profile_categories_heading">Категории деталей (пример ListView)</string>
+    <string name="flight_leaderboard_heading">Таблица лидеров — лучшие полёты</string>
+    <string name="flight_logs_empty">Записей пока нет. Сыграйте, чтобы попасть в рейтинг.</string>
+    <string name="flight_log_primary">%1$d. %2$s — %3$d</string>
+    <string name="flight_log_secondary">%1$s · %2$s</string>
+    <string name="flight_log_deleted_build">Сборка #%1$d (удалена)</string>
+    <string name="watch_3d_model">Смотреть 3D</string>
+    <string name="model_auto_rotate">Авто-вращение</string>
+    <string name="model_auto_rotate_on">Авто: вкл</string>
+    <string name="model_reset">Сброс</string>
+    <string name="model_hide_axes">Скрыть оси</string>
+    <string name="model_show_axes">Показать оси</string>
+    <string name="model_3d_touch_hint">Перетаскивайте дрон пальцем. Оси: X — красная, Y — зелёная, Z — синяя.</string>
+    <string name="builder_reset_done">Выбор сброшен</string>
+    <string name="confirm_delete_part_title">Удалить деталь?</string>
+    <string name="confirm_delete_part_message">Деталь «%1$s» будет удалена из каталога.</string>
+    <plurals name="part_count">
+        <item quantity="one">Найдена %1$d деталь</item>
+        <item quantity="few">Найдено %1$d детали</item>
+        <item quantity="many">Найдено %1$d деталей</item>
+        <item quantity="other">Найдено %1$d детали</item>
+    </plurals>
+    <string name="price_format">Цена: %1$.2f</string>
+    <string name="weight_format">Вес: %1$.1f г</string>
+    <string name="thrust_format">Тяга: %1$.0f г</string>
+    <string name="capacity_format">Ёмкость: %1$d мА·ч</string>
+    <string name="category_unknown">Неизвестная категория</string>
+    <string name="part_category_line">Категория: %1$s</string>
+    <string name="price_weight_format">%1$.2f • %2$.1f г</string>
+    <string-array name="app_language_tags">
+        <item>kk</item>
+        <item>ru</item>
+        <item>en</item>
+    </string-array>
+    <string-array name="app_language_labels">
+        <item>@string/language_kk</item>
+        <item>@string/language_ru</item>
+        <item>@string/language_en</item>
+    </string-array>
+    <string name="catalog_screen_title">Каталог деталей</string>
+    <string name="builder_screen_title">Конструктор дронов</string>
+    <string name="simulator_screen_title">Симулятор полёта</string>
+    <string name="my_builds_screen_title">Мои сборки</string>
+    <string name="profile_screen_title">Профиль пилота</string>
+    <string name="no_camera">Без камеры</string>
+    <string name="frame_type_summary_format">Тип рамы: %1$s\n%2$s</string>
+    <string name="calculator_missing_parts">Для расчёта выберите раму, мотор, пропеллер, батарею и контроллер.</string>
+    <string name="compatibility_low_thrust">Тяга меньше 2x веса дрона — мощности может не хватить для безопасного взлёта.</string>
+    <string name="compatibility_weak_battery">Батарея может быть слишком слабой для моторов (оценка %1$.1f А против %2$.1f А).</string>
+    <string name="compatibility_ok">Явных проблем не найдено.</string>
+    <string name="build_report_format">DroneForge — отчёт о сборке\nНазвание: %1$s\nID: %2$d\nРама ID: %3$d\nМотор ID: %4$d\nПропеллер ID: %5$d\nАккумулятор ID: %6$d\nПолётный контроллер ID: %7$d\nКамера ID: %8$d\nВес: %9$.1f г\nЦена: %10$.2f у.е.\nВремя полёта: %11$.1f мин\nСоздано: %12$s\n</string>
+    <string name="report_external_save_failed">Внутренняя копия сохранена: %1$s\nВнешняя копия недоступна.</string>
+    <string name="invalid_build_data">Не удалось открыть сборку: данные отсутствуют</string>
+    <string name="achievement_heading">Достижения</string>
+    <string name="achievement_first_build">Первая сборка</string>
+    <string name="achievement_five_builds">5 сборок</string>
+    <string name="achievement_game_score">1000 очков за один полёт</string>
+    <string name="achievement_video_watched">Видеоурок просмотрен</string>
+    <string name="achievement_unlocked">Получено достижение: %1$s</string>
+    <string name="achievement_status_done">получено</string>
+    <string name="achievement_status_locked">не получено</string>
+    <string name="achievement_list_row">• %1$s — %2$s</string>
+    <string name="level_rookie">Новичок</string>
+    <string name="level_pilot">Пилот</string>
+    <string name="level_ace">Ас</string>
+    <string name="dark_mode_label">Тёмная тема</string>
+    <string name="language_label">Язык приложения</string>
+    <string name="language_select">Сменить язык</string>
+    <string name="language_kk">Қазақша</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_en">English</string>
+    <string name="logout_button">Выйти</string>
+    <string name="pilot_name_fallback">Пилот</string>
+    <string name="profile_pilot_name_format">Пилот: %1$s</string>
+    <string name="profile_level_format">Уровень: %1$s</string>
+    <string name="profile_experience_max">Опыт: %1$d XP · максимальный уровень</string>
+    <string name="profile_experience_progress">Опыт: %1$d / %2$d XP до следующего уровня</string>
+    <string name="category_stats_title">Статистика деталей по категориям:\n</string>
+    <string name="category_stats_line">%1$s (%2$d) · средняя цена %3$.2f</string>
+    <string name="part_menu_description">Действия с деталью</string>
+    <string name="part_menu_glyph">⋮</string>
+    <string name="report_saved_both_details">Внутренняя копия: %1$s\nВнешняя копия: %2$s</string>
+    <string-array name="part_category_filters">
+        <item>@string/category_all</item>
+        <item>@string/category_frame</item>
+        <item>@string/category_motor</item>
+        <item>@string/category_prop</item>
+        <item>@string/category_battery</item>
+        <item>@string/category_fc</item>
+        <item>@string/category_camera</item>
+    </string-array>
+    <string-array name="part_category_keys">
+        <item></item>
+        <item>frame</item>
+        <item>motor</item>
+        <item>prop</item>
+        <item>battery</item>
+        <item>fc</item>
+        <item>camera</item>
+    </string-array>
+</resources>
